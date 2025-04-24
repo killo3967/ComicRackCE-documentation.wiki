@@ -1,4 +1,4 @@
-Welcome to the ComicRackCE-documentation wiki!
+Welcome to the ComicRackCE plugin documentation wiki!
 
 This wiki aims to help you develop plugins for ComicRackCE.
 It is intended to cover all the necessary points to get you to create a plugin.
